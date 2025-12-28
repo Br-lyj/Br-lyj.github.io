@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Tags on Bruce</title>
+        <link>https://Br-lyj.github.io/tags/</link>
+        <description>Recent content in Tags on Bruce</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-tw</language>
+        <copyright>Bruce</copyright>
+        <lastBuildDate>Sun, 28 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://Br-lyj.github.io/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Hahow</title>
+        <link>https://Br-lyj.github.io/tags/hahow/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/tags/hahow/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Hugo</title>
+        <link>https://Br-lyj.github.io/tags/hugo/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/tags/hugo/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Jimmy</title>
+        <link>https://Br-lyj.github.io/tags/jimmy/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/tags/jimmy/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Web</title>
+        <link>https://Br-lyj.github.io/tags/web/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/tags/web/</guid>
+        <description></description>
+        </item>
+        
+    </channel>
+</rss>

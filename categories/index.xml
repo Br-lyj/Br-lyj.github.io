@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Categories on Bruce</title>
+        <link>https://Br-lyj.github.io/categories/</link>
+        <description>Recent content in Categories on Bruce</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-tw</language>
+        <copyright>Bruce</copyright>
+        <lastBuildDate>Sun, 28 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://Br-lyj.github.io/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>程式</title>
+        <link>https://Br-lyj.github.io/categories/%E7%A8%8B%E5%BC%8F/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/categories/%E7%A8%8B%E5%BC%8F/</guid>
+        <description>&lt;img src="https://Br-lyj.github.io/categories/%E7%A8%8B%E5%BC%8F/%E7%A8%8B%E5%BC%8F.jpg" alt="Featured image of post 程式" /&gt;</description>
+        </item>
+        <item>
+        <title>學習</title>
+        <link>https://Br-lyj.github.io/categories/%E5%AD%B8%E7%BF%92/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/categories/%E5%AD%B8%E7%BF%92/</guid>
+        <description>&lt;img src="https://Br-lyj.github.io/categories/%E5%AD%B8%E7%BF%92/%E5%AD%B8%E7%BF%92.jpg" alt="Featured image of post 學習" /&gt;</description>
+        </item>
+        
+    </channel>
+</rss>

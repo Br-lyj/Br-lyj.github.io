@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Posts on Bruce</title>
+        <link>https://Br-lyj.github.io/post/</link>
+        <description>Recent content in Posts on Bruce</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-tw</language>
+        <copyright>Bruce</copyright>
+        <lastBuildDate>Sun, 28 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://Br-lyj.github.io/post/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>架設個人網站</title>
+        <link>https://Br-lyj.github.io/p/%E6%9E%B6%E8%A8%AD%E5%80%8B%E4%BA%BA%E7%B6%B2%E7%AB%99/</link>
+        <pubDate>Sun, 28 Dec 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://Br-lyj.github.io/p/%E6%9E%B6%E8%A8%AD%E5%80%8B%E4%BA%BA%E7%B6%B2%E7%AB%99/</guid>
+        <description>&lt;img src="https://Br-lyj.github.io/default.jpg" alt="Featured image of post 架設個人網站" /&gt;&lt;p&gt;這是我的第一篇文章，練習架設個人網站。&lt;/p&gt;
+&lt;h1 id=&#34;由來&#34;&gt;由來
+&lt;/h1&gt;&lt;p&gt;會有這一切的出現是因為我學習了Hahow中的課程，課程中帶著我從建立GitHub到使用Hugo找網頁樣式，並在最後實際的操作。&lt;/p&gt;
+&lt;p&gt;也因此我有試著在Hugo找到一個喜歡的網站樣式，最後找到的是現在的這個，由Jimmy設計的Stack樣式。&lt;/p&gt;
+&lt;p&gt;由於檔案中有寫說可以使用、修改，甚至發佈，因此我就將這個拿來當作第一次架設個人網站的練習。&lt;/p&gt;
+&lt;h1 id=&#34;感謝&#34;&gt;感謝
+&lt;/h1&gt;&lt;p&gt;感謝有這樣子的機會，這樣子的資源讓我學習。&lt;/p&gt;</description>
+        </item>
+        
+    </channel>
+</rss>
